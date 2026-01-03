@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Home, PackagePlus, User, HelpCircle } from 'lucide-react';
+import { Home, PackagePlus, User, HelpCircle, Truck } from 'lucide-react';
 
 import {
   Sidebar,
@@ -22,6 +22,7 @@ export function MainSidebar() {
   const menuItems = [
     { href: '/dashboard', label: 'Dashboard', icon: Home },
     { href: '/requests/new', label: 'New Request', icon: PackagePlus },
+    { href: '/courier', label: 'Become a Courier', icon: Truck },
     { href: '/profile', label: 'Profile', icon: User },
   ];
 
